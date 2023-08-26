@@ -99,7 +99,7 @@ O "ArteSerena" é um aplicativo que combina a criatividade da arte com a terapia
 # **Requisitos Não Funcionais:**
 
 1. **Acessibilidade e Usabilidade:**
-   - Interface compatível com leitores de tela e tecnologias assistivas.
+   - Interface compatível com leitores de tela e tecnologias assistidas.
    - Instruções claras e fácil navegação para diversos níveis de habilidade.
 
 2. **Privacidade e Confidencialidade:**
@@ -197,3 +197,68 @@ Carlos Mendes, 45 anos, é um voluntário ativo em uma organização sem fins lu
 - Desafios: Encontrar maneiras de usar suas habilidades para ajudar os outros
 - Objetivos: Compartilhar sua paixão pela arte, criar um impacto positivo na comunidade
 - Uso do Aplicativo: Carlos utiliza o aplicativo para criar grupos de voluntariado em arte terapia, compartilhar tutoriais e inspirar outros a explorar a arte como uma forma de terapia. Ele também participa de sessões de grupo para ampliar seu conhecimento e trocar experiências com os participantes.
+
+# **Persona 3: Ana Torres**
+
+**Descrição:**
+Ana Torres, 22 anos, é uma estudante universitária que enfrenta uma fase de transição em sua vida. Ela está se adaptando a uma nova cidade, longe de sua família e amigos, e enfrenta sentimentos de solidão e ansiedade. Ela tem interesse em arte, mas nunca se considerou talentosa o suficiente para se envolver nela de forma mais profunda.
+
+**Imagem:**
+![Imagem da Persona 3](https://i.imgur.com/456abc.jpg)
+
+**Informações:**
+- Idade: 22 anos
+- Profissão: Estudante universitária
+- Interesses: Música, filmes, escrever
+- Desafios: Solidão, ansiedade, autoestima baixa
+- Objetivos: Encontrar maneiras de lidar com a solidão, explorar sua criatividade
+- Uso do Aplicativo: Ana utiliza o aplicativo para participar de sessões virtuais de arteterapia em grupo, buscando uma forma de se conectar com outras pessoas e descobrir uma nova maneira de se expressar. Ela também explora os tutoriais para aprender técnicas artísticas e gradualmente ganhar confiança em suas habilidades.
+
+****************************************************************************************************************************************************
+
+# **Diagrama de Casos de Uso:**
+
+1. **Registrar Conta:**
+   - Ator: Usuário
+   - Descrição: O usuário pode se registrar no aplicativo criando uma conta com suas informações pessoais.
+   
+2. **Explorar Tutoriais:**
+   - Ator: Usuário
+   - Descrição: O usuário pode navegar e visualizar os tutoriais disponíveis, incluindo origami, pintura em aquarela e desenho.
+   
+3. **Participar de Sessão de Grupo:**
+   - Ator: Usuário
+   - Descrição: O usuário pode se inscrever e participar de sessões virtuais de arteterapia em grupo.
+   
+4. **Criar Comunidade de Arte Voluntária:**
+   - Ator: Usuário (Voluntário)
+   - Descrição: O voluntário pode criar grupos de arte terapia voluntária e convidar outros participantes a se juntarem.
+   
+5. **Compartilhar Criações e Participar de Discussões:**
+   - Ator: Usuário
+   - Descrição: O usuário pode compartilhar suas criações artísticas, como fotos de projetos e receber feedback da comunidade. Também pode participar de discussões em grupos temáticos.
+   
+6. **Visualizar Vídeos e Adicionar à Playlist:**
+   - Ator: Usuário
+   - Descrição: O usuário pode assistir a vídeos relacionados à arte terapia, relaxamento e técnicas artísticas. Também pode adicionar vídeos a uma playlist personalizada.
+   
+7. **Acessar Tutoriais por Voz:**
+   - Ator: Usuário
+   - Descrição: O usuário pode acessar tutoriais narrados por voz, que oferecem orientações passo a passo de atividades artísticas.
+   
+**Diagrama de Sequência:**
+
+1. **Participação em Sessão de Grupo:**
+   - O usuário seleciona uma sessão de grupo no calendário.
+   - O sistema exibe detalhes da sessão, incluindo tema e horário.
+   - O usuário confirma sua inscrição na sessão.
+   - No dia e horário da sessão, o usuário entra na sala virtual através do aplicativo.
+   - O sistema conecta o usuário à sessão e exibe o profissional de saúde mental conduzindo a atividade.
+   - Durante a sessão, o usuário interage com outros participantes e compartilha sua tela para mostrar sua criação artística.
+   - Ao final, o sistema agradece ao usuário por participar e convida-o a deixar um feedback sobre a experiência.
+
+**Diagrama de Estado:**
+
+1. **Estado do Usuário: Não Registrado -> Registrado -> Participando de Sessão -> Explorando Tutoriais -> Compartilhando Criações.**
+
+Essa é uma modelagem textual leve do sistema, descrevendo alguns dos principais casos de uso, a sequência de ações e a evolução do estado do usuário ao interagir com o aplicativo "ArteSerena".
