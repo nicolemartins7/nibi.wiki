@@ -1,3 +1,5 @@
+# **Bem-vindx ao ArtSerena <3**
+
 O "ArteSerena" é um aplicativo que combina a riqueza da arte terapia com a versatilidade da tecnologia, proporcionando uma plataforma abrangente para expressão, aprendizado e desenvolvimento pessoal.
 
 O aplicativo "ArteSerena" é projetado para fornecer uma jornada de autocuidado e desenvolvimento pessoal através da arte terapia, oferecendo um espaço seguro e inspirador para pessoas em vulnerabilidade social.
@@ -5,25 +7,25 @@ O aplicativo "ArteSerena" é projetado para fornecer uma jornada de autocuidado 
 O "ArteSerena" oferece recursos, incluindo vídeos inspiradores, uma comunidade envolvente, tutoriais detalhados e a possibilidade de adicionar suas próprias criações multimídia. Este aplicativo busca verdadeiramente enriquecer a jornada de autodescoberta e autocuidado através da arte terapia.
 
 ********************************************************************************************************************************************
-**O Problema ou Oportunidade Percebida:**
+# **O Problema ou Oportunidade Percebida:**
 
 O problema identificado é a falta de acesso a serviços de arte terapia para grupos em vulnerabilidade social, como pessoas com problemas de saúde mental ou situações socioeconômicas desfavoráveis. As barreiras físicas, financeiras e geográficas dificultam a participação nesses serviços, privando esses grupos dos benefícios da arte terapia.
 
-**Razão ou Justificativa para esta Demanda:**
+# **Razão ou Justificativa para esta Demanda:**
 
 A arte terapia tem se mostrado eficaz na promoção da saúde mental, autoexpressão e bem-estar emocional. No entanto, muitas pessoas em vulnerabilidade social não têm acesso a essas práticas terapêuticas devido a várias barreiras. Um aplicativo que oferece uma plataforma acessível e inclusiva para a arte terapia aborda essas lacunas, permitindo que mais pessoas tenham acesso a recursos terapêuticos valiosos.
 
-**Descrição Sucinta do Produto de Software:**
+# **Descrição Sucinta do Produto de Software:**
 
 O "ArteSerena" é um aplicativo que combina a criatividade da arte com a terapia para promover o bem-estar emocional. Oferece uma variedade de atividades artísticas, tutoriais interativos, sessões de arteterapia virtual e a possibilidade de compartilhar criações com uma comunidade de apoio. Além disso, permite o acesso a vídeos inspiradores, criação de playlists e comunidades temáticas para interação e aprendizado mútuo.
 
-**Clientes, Usuários e Demais Envolvidos/Impactados:**
+# **Clientes, Usuários e Demais Envolvidos/Impactados:**
 
 - **Clientes:** Organizações de saúde mental, instituições de caridade, clínicas terapêuticas.
 - **Usuários Principais:** Pessoas em vulnerabilidade social, incluindo aquelas com problemas de saúde mental e situações socioeconômicas desfavoráveis.
 - **Usuários Secundários:** Profissionais de saúde mental, instrutores de arte, voluntários em arte terapia.
 
-**Principais Etapas para Construir o Produto:**
+# **Principais Etapas para Construir o Produto:**
 
 1. **Definição de Requisitos:** Detalhar requisitos funcionais e não funcionais do aplicativo.
 2. **Design de Interface:** Criar uma interface intuitiva e agradável.
@@ -34,7 +36,7 @@ O "ArteSerena" é um aplicativo que combina a criatividade da arte com a terapia
 7. **Implantação e Lançamento:** Disponibilizar o aplicativo em plataformas móveis e web.
 8. **Suporte e Melhorias:** Monitorar o uso e implementar atualizações conforme o feedback.
 
-**Principais Critérios de Qualidade:**
+# **Principais Critérios de Qualidade:**
 
 - **Acessibilidade:** O aplicativo deve ser compatível com tecnologias assistivas e oferecer uma experiência amigável para todos os usuários.
 - **Estabilidade:** Deve funcionar sem problemas durante sessões de grupo, evitando quedas ou falhas.
@@ -47,7 +49,9 @@ O "ArteSerena" é um aplicativo que combina a criatividade da arte com a terapia
 - **Performance:** O tempo de resposta do aplicativo e a velocidade de carregamento de conteúdo devem ser rápidos e eficientes.
 - **Impacto Social:** O produto deve demonstrar impacto positivo na saúde mental e bem-estar dos usuários em vulnerabilidade social.
 
-**Requisitos Funcionais:**
+********************************************************************************************************************************************
+
+# **Requisitos Funcionais:**
 
 1. **Exploração Criativa:**
    - Oferecer tutoriais interativos de origami, pintura em aquarela e desenho.
@@ -92,7 +96,7 @@ O "ArteSerena" é um aplicativo que combina a criatividade da arte com a terapia
     - Disponibilizar tutoriais detalhados por escrito e em áudio.
     - Oferecer opções acessíveis para diferentes estilos de aprendizado.
 
-**Requisitos Não Funcionais:**
+# **Requisitos Não Funcionais:**
 
 1. **Acessibilidade e Usabilidade:**
    - Interface compatível com leitores de tela e tecnologias assistivas.
@@ -127,3 +131,69 @@ O "ArteSerena" é um aplicativo que combina a criatividade da arte com a terapia
 10. **Interação de Voz:**
     - Qualidade clara e compreensível para tutoriais em áudio.
 
+*********************************************************************************************************************************************
+
+# **Introdução:**
+
+No mundo contemporâneo, caracterizado por sua rápida interconexão, a importância da saúde mental e do bem-estar ganhou reconhecimento sem precedentes. Infelizmente, indivíduos que enfrentam vulnerabilidade devido a diferentes desafios socioeconômicos ou problemas de saúde mental frequentemente encontram dificuldades para acessar recursos terapêuticos que possam auxiliar em sua jornada de cura. Essa disparidade no acesso aponta para uma oportunidade de preencher essa lacuna e fornecer uma solução que aproveite o poder transformador da arte terapia.
+
+Este trabalho apresenta o conceito e desenvolvimento do aplicativo "ArteSerena" - uma plataforma digital projetada para democratizar os benefícios da arte terapia para grupos marginalizados. O objetivo do aplicativo "ArteSereno" é derrubar barreiras de entrada, tornando a expressão artística terapêutica acessível a todos, independentemente de suas circunstâncias. Através da integração cuidadosa de atividades criativas, sessões virtuais em grupo e uma comunidade de apoio, este aplicativo busca melhorar o bem-estar mental, fomentar a autoexpressão e criar um espaço inclusivo para a cura. Nas seções a seguir, exploramos a problemática, a justificativa, os recursos e o potencial impacto do aplicativo "ArteSerena", lançando luz sobre como a tecnologia pode ser empregada para o benefício da saúde mental em comunidades menos privilegiadas.
+
+********************************************************************************************************************************************
+
+# **Preâmbulo:**
+
+Este trabalho apresenta o projeto de um aplicativo de arte terapia, desenvolvido na instituição [Nome da Instituição], com foco na área de Tecnologia da Informação e Saúde Mental. O aplicativo "ArteSerena" tem como objetivo oferecer acesso inclusivo à arte terapia para grupos vulneráveis, promovendo o bem-estar emocional e a expressão criativa.
+
+********************************************************************************************************************************************
+
+# **Cenário: Participação em uma Sessão Virtual de Arte Terapia**
+
+**Contexto:** Maria, uma jovem de 25 anos, enfrenta ansiedade e depressão devido às pressões acadêmicas e desafios pessoais. Ela ouviu falar do aplicativo "ArteSerena" por meio de um amigo e decidiu explorá-lo como uma maneira de lidar com suas emoções de maneira criativa.
+
+**Cenário:**
+Maria baixou o aplicativo "ArteSerena" em seu smartphone e fez o cadastro. Ao entrar no aplicativo, ela é saudada por uma interface acolhedora com cores suaves e um layout intuitivo. Ela explora os diversos recursos disponíveis: tutoriais de origami, pintura em aquarela e desenho, além de vídeos inspiradores e a opção de se juntar a sessões virtuais de arteterapia em grupo.
+
+Hoje é o dia de uma sessão virtual que Maria escolheu participar. Ela acessa o calendário de sessões e seleciona a que mais se encaixa em sua agenda. O aplicativo oferece informações sobre o tema da sessão e o profissional de saúde mental que a conduzirá.
+
+Minutos antes da sessão, Maria recebe uma notificação lembrando-a do evento. Ela entra na sala virtual através do aplicativo e encontra outras pessoas participando da sessão. O profissional de saúde mental cumprimenta a todos e introduz o tema do dia: "Expressão através da Aquarela".
+
+Durante a sessão, Maria segue as orientações do profissional e começa a pintar em aquarela, explorando suas emoções através das cores e formas. Ela também se sente conectada aos outros participantes, pois todos compartilham suas experiências e comentam sobre as criações uns dos outros. O aplicativo permite que eles compartilhem fotos de suas obras em tempo real.
+
+Após a sessão, o aplicativo convida Maria a deixar um feedback sobre a experiência. Ela se sente inspirada e grata pela oportunidade de se expressar de maneira criativa e se conectar com outras pessoas que entendem seus sentimentos. Ela explora mais tutoriais e salva suas criações em sua galeria pessoal.
+
+O aplicativo "ArteSerena" se tornou um refúgio para Maria, proporcionando um espaço seguro para expressão, autoconhecimento e apoio emocional através da arte terapia.
+
+*****************************************************************************************************************************************************
+
+# **Persona 1: Maria Silva**
+
+**Descrição:**
+Maria Silva, 30 anos, é uma professora do ensino fundamental que lida com altos níveis de estresse devido à demanda constante de trabalho e às responsabilidades familiares. Ela sempre teve um interesse pela arte, mas nunca teve tempo para explorá-la. Ela sofre de ansiedade ocasional e está em busca de maneiras de relaxar e se expressar de forma criativa.
+
+**Imagem:**
+![Imagem da Persona 1](https://i.imgur.com/xyzabc.jpg)
+
+**Informações:**
+- Idade: 30 anos
+- Profissão: Professora do ensino fundamental
+- Interesses: Arte, leitura, jardinagem
+- Desafios: Estresse no trabalho, falta de tempo para atividades pessoais
+- Objetivos: Encontrar uma saída criativa para o estresse, melhorar o bem-estar emocional
+- Uso do Aplicativo: Maria utiliza o aplicativo para participar de sessões de arteterapia virtual e aprender técnicas de pintura que possa aplicar em momentos de relaxamento.
+
+# **Persona 2: Carlos Mendes**
+
+**Descrição:**
+Carlos Mendes, 45 anos, é um voluntário ativo em uma organização sem fins lucrativos que oferece apoio a pessoas em situações de vulnerabilidade social. Ele é apaixonado por arte e acredita no poder da expressão criativa para promover o bem-estar mental. Ele deseja encontrar maneiras de compartilhar sua paixão pela arte e contribuir para a comunidade.
+
+**Imagem:**
+![Imagem da Persona 2](https://i.imgur.com/123abc.jpg)
+
+**Informações:**
+- Idade: 45 anos
+- Profissão: Profissional de marketing (trabalho voluntário em uma organização sem fins lucrativos)
+- Interesses: Arte, voluntariado, educação
+- Desafios: Encontrar maneiras de usar suas habilidades para ajudar os outros
+- Objetivos: Compartilhar sua paixão pela arte, criar um impacto positivo na comunidade
+- Uso do Aplicativo: Carlos utiliza o aplicativo para criar grupos de voluntariado em arte terapia, compartilhar tutoriais e inspirar outros a explorar a arte como uma forma de terapia. Ele também participa de sessões de grupo para ampliar seu conhecimento e trocar experiências com os participantes.
